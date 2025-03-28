@@ -13,4 +13,5 @@
 ## Diagrama UML 
 ![Clase UML](https://github.com/user-attachments/assets/27e05f34-699a-410b-b873-8f23c7551c87)
 
-### Las clases están definidas de manera directa en el código para optimización y los colores "🟦", "🟥", "🟩", "🟨". Se sacaron de una prueba de ajustes para optimizar el hecho del copilador y las clases # definir
+
+Las clases están definidas de manera directa en el código para optimización y los colores "🟦", "🟥", "🟩", "🟨". Se sacaron de una prueba de ajustes para optimizar el hecho del copilador y las clases # definir
