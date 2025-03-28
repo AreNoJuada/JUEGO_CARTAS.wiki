@@ -5,7 +5,7 @@
 * MIGUEL
 * JUAN DAVID
 
-### CARACTERIRSTICAS
+### CARACTERISTICAS
 * El juego tiene la finalidad de asemejarse al juego conocido como "Clash" la tipología de datos que se manejaron van dictadas junto con sus clase el modelaje y programación del juego totalmente desarrollo en "C++ online" copilador gratis que contiene más complementación en los códigos, si se q
 
 
